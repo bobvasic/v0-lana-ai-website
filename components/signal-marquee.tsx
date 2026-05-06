@@ -23,7 +23,7 @@ export function SignalMarquee() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-background to-transparent"
       />
-      <div className="flex w-max animate-lana-marquee gap-10 whitespace-nowrap pr-10">
+      <div className="flex w-max animate-ic-marquee gap-10 whitespace-nowrap pr-10">
         {doubled.map((it, i) => (
           <span
             key={i}
