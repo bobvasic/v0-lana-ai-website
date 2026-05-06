@@ -17,7 +17,7 @@ export function Hero() {
         </h1>
 
         <p className="mt-6 max-w-[54ch] text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
-          Lana reads Solana the way light reads water. Thousands of pixels breed
+          Intellchance reads Solana the way light reads water. Thousands of pixels breed
           into waves, settle into soft geometry, then scatter again — a quiet
           visualization of the network thinking out loud.
         </p>

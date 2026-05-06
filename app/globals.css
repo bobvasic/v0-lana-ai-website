@@ -4,7 +4,7 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Lana-inspired palette: deep ink background with warm amber + coral accents */
+  /* Intellchance palette: deep ink background with warm amber + coral accents */
   --background: oklch(0.14 0.012 60);
   --foreground: oklch(0.96 0.018 80);
 
@@ -141,29 +141,29 @@
   }
 
   /* Soft pulse for the live status dot */
-  @keyframes lana-pulse {
+  @keyframes ic-pulse {
     0%, 100% { opacity: 1; transform: scale(1); }
     50% { opacity: 0.55; transform: scale(0.85); }
   }
-  .animate-lana-pulse {
-    animation: lana-pulse 2.2s ease-in-out infinite;
+  .animate-ic-pulse {
+    animation: ic-pulse 2.2s ease-in-out infinite;
   }
 
   /* Gentle drift for copy to feel alive alongside the canvas */
-  @keyframes lana-drift {
+  @keyframes ic-drift {
     0%, 100% { transform: translate3d(0,0,0); }
     50% { transform: translate3d(0,-4px,0); }
   }
-  .animate-lana-drift {
-    animation: lana-drift 9s ease-in-out infinite;
+  .animate-ic-drift {
+    animation: ic-drift 9s ease-in-out infinite;
   }
 
   /* Marquee for capability strip */
-  @keyframes lana-marquee {
+  @keyframes ic-marquee {
     from { transform: translateX(0); }
     to   { transform: translateX(-50%); }
   }
-  .animate-lana-marquee {
-    animation: lana-marquee 38s linear infinite;
+  .animate-ic-marquee {
+    animation: ic-marquee 38s linear infinite;
   }
 }

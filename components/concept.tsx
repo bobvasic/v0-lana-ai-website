@@ -40,7 +40,7 @@ export function Concept() {
             Shapes settle.
           </h2>
           <p className="mt-5 max-w-[46ch] text-pretty leading-relaxed text-muted-foreground">
-            The Lana background is not decoration — it is a visualization
+            The Intellchance background is not decoration — it is a visualization
             language. Each pixel is an agent following three rules at once:
             drift with the field, listen for the shape, respect the user.
             Together they produce a calm, legible canvas behind every page of

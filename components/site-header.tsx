@@ -14,15 +14,15 @@ export function SiteHeader() {
       <div className="mx-auto mt-4 flex w-[min(1200px,calc(100%-2rem))] items-center justify-between rounded-full glass px-3 py-2 shadow-[0_1px_0_0_oklch(0.98_0.02_80/0.08)_inset]">
         <Link
           href="/"
-          aria-label="Lana — home"
+          aria-label="Intellchance — home"
           className="flex items-center gap-2 pl-2"
         >
-          <LanaMark />
+          <IntellchanceMark />
           <span className="font-serif text-[1.15rem] leading-none tracking-tight text-foreground">
-            lana
+            intellchance
           </span>
           <span className="ml-2 hidden items-center gap-1.5 rounded-full border border-border/60 bg-background/40 px-2 py-[3px] text-[10px] uppercase tracking-[0.14em] text-muted-foreground sm:inline-flex">
-            <span className="size-1.5 rounded-full bg-primary animate-lana-pulse" />
+            <span className="size-1.5 rounded-full bg-primary animate-ic-pulse" />
             live · mainnet
           </span>
         </Link>
@@ -59,7 +59,7 @@ export function SiteHeader() {
   )
 }
 
-function LanaMark() {
+function IntellchanceMark() {
   return (
     <span
       aria-hidden="true"

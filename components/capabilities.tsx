@@ -4,7 +4,7 @@ const CAPS = [
   {
     icon: Search,
     title: "Natural-language search",
-    body: "Ask Lana about any address, program, or token. Answers arrive with provenance.",
+    body: "Ask Intellchance about any address, program, or token. Answers arrive with provenance.",
   },
   {
     icon: Network,
@@ -50,7 +50,7 @@ export function Capabilities() {
           </h2>
         </div>
         <p className="max-w-md text-pretty text-sm leading-relaxed text-muted-foreground">
-          Lana translates Solana&apos;s raw signal into prose, graphs, and
+          Intellchance translates Solana&apos;s raw signal into prose, graphs, and
           quiet motion. Built for analysts, traders, and the curious.
         </p>
       </div>
