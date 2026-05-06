@@ -14,12 +14,12 @@ export function SiteHeader() {
       <div className="mx-auto mt-4 flex w-[min(1200px,calc(100%-2rem))] items-center justify-between rounded-full glass px-3 py-2 shadow-[0_1px_0_0_oklch(0.98_0.02_80/0.08)_inset]">
         <Link
           href="/"
-          aria-label="Intellchance — home"
+          aria-label="IntelliChance — home"
           className="flex items-center gap-2 pl-2"
         >
-          <IntellchanceMark />
+          <IntelliChanceMark />
           <span className="font-serif text-[1.15rem] leading-none tracking-tight text-foreground">
-            intellchance
+            IntelliChance
           </span>
           <span className="ml-2 hidden items-center gap-1.5 rounded-full border border-border/60 bg-background/40 px-2 py-[3px] text-[10px] uppercase tracking-[0.14em] text-muted-foreground sm:inline-flex">
             <span className="size-1.5 rounded-full bg-primary animate-ic-pulse" />
@@ -59,7 +59,7 @@ export function SiteHeader() {
   )
 }
 
-function IntellchanceMark() {
+function IntelliChanceMark() {
   return (
     <span
       aria-hidden="true"

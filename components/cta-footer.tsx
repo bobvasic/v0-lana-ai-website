@@ -32,7 +32,7 @@ export function CtaFooter() {
               href="#launch"
               className="group inline-flex items-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-medium text-primary-foreground shadow-[0_10px_40px_-12px_oklch(0.78_0.16_65/0.55)] transition-transform hover:scale-[1.02]"
             >
-              Launch Intellchance
+              Launch IntelliChance
               <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>
             <Link
@@ -47,7 +47,7 @@ export function CtaFooter() {
 
       <footer className="mt-14 flex flex-col gap-6 border-t border-border/60 pt-8 md:flex-row md:items-center md:justify-between">
         <div className="flex items-center gap-3 text-sm text-muted-foreground">
-          <span className="font-serif text-lg text-foreground">intellchance</span>
+          <span className="font-serif text-lg text-foreground">IntelliChance</span>
           <span className="opacity-40">·</span>
           <span>An AI-powered Solana explorer.</span>
         </div>
@@ -79,7 +79,7 @@ export function CtaFooter() {
       </footer>
 
       <p className="mt-6 font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground/70">
-        © {new Date().getFullYear()} intellchance labs · crafted with pixels and patience
+        © {new Date().getFullYear()} IntelliChance Labs · crafted with pixels and patience
       </p>
     </section>
   )

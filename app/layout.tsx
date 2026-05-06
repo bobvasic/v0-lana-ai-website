@@ -24,9 +24,9 @@ const instrumentSerif = Instrument_Serif({
 })
 
 export const metadata: Metadata = {
-  title: "Intellchance — A living canvas for on-chain intelligence",
+  title: "IntelliChance — A living canvas for on-chain intelligence",
   description:
-    "Intellchance is an AI-powered Solana explorer. Thousands of breeding pixels form waves and soft geometric shapes — a living canvas for on-chain intelligence.",
+    "IntelliChance is an AI-powered Solana explorer. Thousands of breeding pixels form waves and soft geometric shapes — a living canvas for on-chain intelligence.",
   generator: "v0.app",
   icons: {
     icon: [
