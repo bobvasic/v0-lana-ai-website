@@ -28,6 +28,20 @@ export const metadata: Metadata = {
   description:
     "IntelliChance is an AI-powered Solana explorer. Thousands of breeding pixels form waves and soft geometric shapes — a living canvas for on-chain intelligence.",
   generator: "v0.app",
+  openGraph: {
+    title: "IntelliChance — A living canvas for on-chain intelligence",
+    description:
+      "IntelliChance is an AI-powered Solana explorer. Thousands of breeding pixels form waves and soft geometric shapes — a living canvas for on-chain intelligence.",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "IntelliChance — AI-Powered On-Chain Intelligence",
+      },
+    ],
+    type: "website",
+  },
   icons: {
     icon: [
       { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
